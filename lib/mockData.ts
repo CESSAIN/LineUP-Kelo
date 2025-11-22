@@ -1,0 +1,88 @@
+import { Concert, UserProfile } from "../types";
+
+export const MOCK_CONCERTS: Concert[] = [
+  {
+    id: '1',
+    artist: 'Coldplay',
+    tourName: 'Music of the Spheres',
+    venue: 'Estadio River Plate',
+    city: 'Buenos Aires',
+    country: 'Argentina',
+    date: '2022-10-25',
+    companions: ['Sofia', 'Lucas'],
+    rating: 5,
+    detailedRating: { artist: 5, sound: 5, scenography: 5, performance: 5, venue: 4 },
+    photos: [],
+    notes: "Incredible lights!"
+  },
+  {
+    id: '2',
+    artist: 'Taylor Swift',
+    tourName: 'The Eras Tour',
+    venue: 'Allianz Parque',
+    city: 'São Paulo',
+    country: 'Brazil',
+    date: '2023-11-24',
+    companions: ['Sofia'],
+    rating: 5,
+    detailedRating: { artist: 5, sound: 4, scenography: 5, performance: 5, venue: 3 },
+    photos: [],
+  },
+  {
+    id: '3',
+    artist: 'The Weeknd',
+    tourName: 'After Hours',
+    venue: 'Wembley Stadium',
+    city: 'London',
+    country: 'UK',
+    date: '2023-08-18',
+    companions: ['Lucas', 'Martin'],
+    rating: 4,
+    photos: [],
+  },
+  {
+    id: '4',
+    artist: 'Metallica',
+    tourName: 'M72 World Tour',
+    venue: 'SoFi Stadium',
+    city: 'Los Angeles',
+    country: 'USA',
+    date: '2023-08-25',
+    companions: [],
+    rating: 5,
+    photos: [],
+  },
+  {
+    id: '5',
+    artist: 'Dua Lipa',
+    tourName: 'Future Nostalgia',
+    venue: 'WiZink Center',
+    city: 'Madrid',
+    country: 'Spain',
+    date: '2022-06-03',
+    companions: ['Elena'],
+    rating: 4,
+    photos: [],
+  },
+  {
+    id: '6',
+    artist: 'Coldplay',
+    tourName: 'A Head Full of Dreams',
+    venue: 'Estadio Único',
+    city: 'La Plata',
+    country: 'Argentina',
+    date: '2017-11-14',
+    companions: ['Sofia'],
+    rating: 5,
+    photos: [],
+  }
+];
+
+export const INITIAL_USER: UserProfile = {
+  id: 'u1',
+  name: 'Kelo',
+  homeCity: 'Buenos Aires',
+  bio: 'Music lover & Concert hopper',
+  avatar: 'https://api.dicebear.com/7.x/avataaars/svg?seed=Kelo',
+  concerts: MOCK_CONCERTS
+};
